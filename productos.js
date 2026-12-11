@@ -5,7 +5,7 @@
 
 const MARCA = {
   nombre: "Puñal",
-  frase: "Frase de la marca acá",          // barra negra superior
+  frase: "Pedi tu presupuesto",          // barra negra superior
   whatsapp: "5492920276985",               // código de país + área + número, sin + ni espacios
   email: "punialestudio@gmail.com",
   instagram: "punialestudio"
