@@ -97,14 +97,14 @@ const PRODUCTOS = [
 
   // ---------- Impresos (precios a definir: con null dice "Consultar") ----------
   {
-    id: "stickers", nombre: "Pack de stickers", categoria: "Impresos", precio: null,
+    id: "stickers", nombre: "Pack de stickers", categoria: "Impresiones", precio: null,
     descripcion: "Pack de stickers de Puñal.",
     imagen: "img/stickers.webp",
     alt: "Pack de stickers de Puñal: osos ilustrados en una bolsita con cabecera rosa",
     mp: ""
   },
   {
-    id: "afiche", nombre: "Afiche", categoria: "Impresos", precio: null,
+    id: "afiche", nombre: "Afiche", categoria: "Impresiones", precio: null,
     descripcion: "Afiche ilustrado.",
     imagen: "img/afiche.webp",
     alt: "Afiche ilustrado de dos osos corriendo, en blanco y negro",
