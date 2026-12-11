@@ -28,7 +28,7 @@ const ASPECTO_BASE = "1084 / 1119"; // ancho / alto de las imágenes base
 const SECCIONES = [
   { id: "remeras",   titulo: "Remeras",   categoria: "Remeras" },
   { id: "novedades", titulo: "Novedades", novedad: true },
-  { id: "impresos",  titulo: "Impresos",  categoria: "Impresos" },
+  { id: "impresiones",  titulo: "Impresiones",  categoria: "Impresiones" },
   { id: "fanzines",  titulo: "Fanzines",  categoria: "Fanzines" },
   { id: "servicios", titulo: "Servicios", categoria: "Servicios" },
   { id: "ofertas",   titulo: "Ofertas",   oferta: true }
@@ -50,7 +50,7 @@ const SECCIONES = [
 //   giro:     grados de inclinación en la home (0 = derecha).
 //   talles:   opcional, pisa TALLES.
 //
-//   Resto de los productos (fanzines, impresos, servicios):
+//   Resto de los productos (fanzines, impresiones, servicios):
 //   imagen: ruta de la foto.   alt: descripción de la imagen.
 //   boton:  texto del botón de WhatsApp.   mensaje: texto que llega por WhatsApp.
 // ------------------------------------------------------------
